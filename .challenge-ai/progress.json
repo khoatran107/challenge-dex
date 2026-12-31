@@ -1,0 +1,29 @@
+{
+  "challenge": "DEX",
+  "version": "1.0",
+  "startedAt": "2026-12-30T00:19:39Z",
+  "currentCheckpoint": "liquidity",
+  "currentQuestion": 0,
+  "checkpoints": {
+    "reserves-init": {
+      "status": "completed",
+      "method": "coded",
+      "completedAt": "2026-12-30T00:55:36Z"
+    },
+    "price": {
+      "status": "completed",
+      "method": "coded",
+      "completedAt": "2026-12-30T01:58:50Z"
+    },
+    "swapping": {
+      "status": "completed",
+      "method": "coded",
+      "completedAt": "2026-12-30T02:35:18Z"
+    },
+    "liquidity": {
+      "status": "completed",
+      "method": "coded",
+      "completedAt": "2026-12-30T04:09:25Z"
+    }
+  }
+}
